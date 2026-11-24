@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Generator</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body data-page="exam">
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2 class="logo">Student AI</h2>
+        <nav>
+            <a href="../index.html" class="nav-link">Dashboard</a>
+            <a href="summarizer.html" class="nav-link">Lecture Summarizer</a>
+            <a href="tutor.html" class="nav-link">AI Tutor</a>
+            <a href="exam.html" class="nav-link active">Exam Generator</a>
+            <a href="question_answer.html" class="nav-link">Document Q&A</a>
+        </nav>
+        <div class="sidebar-footer">
+            <p>Academic Assistant</p>
+            <small>Powered by AI</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Exam Question Generator</h1>
+                <p>Create practice questions from your lecture material.</p>
+            </div>
+            <a href="../index.html" class="back-link">Dashboard</a>
+        </header>
+
+        <section class="workspace">
+
+            <div class="input-panel">
+                <h2>Exam Settings</h2>
+
+                <label for="examText">Lecture Content</label>
+                <textarea
+                    id="examText"
+                    placeholder="Paste your lecture material..."
+                ></textarea>
+
+                <div class="form-group">
+                    <label for="questionCount">Number of Questions</label>
+                    <input
+                        type="number"
+                        id="questionCount"
+                        min="1"
+                        max="50"
+                        value="10"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="difficulty">Difficulty Level</label>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+
+                <button id="examBtn" class="primary-button">
+                    Generate Exam
+                </button>
+            </div>
+
+            <div class="output-panel">
+                <h2>Generated Questions</h2>
+                <div id="examOutput" class="output-box">
+                    Your practice exam will appear here.
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

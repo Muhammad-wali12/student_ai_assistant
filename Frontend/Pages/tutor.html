@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body data-page="tutor">
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2 class="logo">Student AI</h2>
+        <nav>
+            <a href="../index.html" class="nav-link">Dashboard</a>
+            <a href="summarizer.html" class="nav-link">Lecture Summarizer</a>
+            <a href="tutor.html" class="nav-link active">AI Tutor</a>
+            <a href="exam.html" class="nav-link">Exam Generator</a>
+            <a href="question_answer.html" class="nav-link">Document Q&A</a>
+        </nav>
+        <div class="sidebar-footer">
+            <p>Academic Assistant</p>
+            <small>Powered by AI</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>AI Tutor</h1>
+                <p>Ask questions and learn concepts step by step.</p>
+            </div>
+            <a href="../index.html" class="back-link">Dashboard</a>
+        </header>
+
+        <section class="chat-panel">
+
+            <div class="chat-heading">
+                <h2>Academic Assistant</h2>
+                <p>Ask anything related to your studies.</p>
+            </div>
+
+            <div id="tutorOutput" class="chat-output">
+                <div class="assistant-message">
+                    Hello! What academic concept would you like to learn today?
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <textarea
+                    id="tutorQuestion"
+                    rows="2"
+                    placeholder="Ask your question..."
+                ></textarea>
+
+                <button id="tutorBtn" class="primary-button">
+                    Ask AI
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
