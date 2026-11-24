@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Q&A</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body data-page="question-answer">
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2 class="logo">Student AI</h2>
+        <nav>
+            <a href="../index.html" class="nav-link">Dashboard</a>
+            <a href="summarizer.html" class="nav-link">Lecture Summarizer</a>
+            <a href="tutor.html" class="nav-link">AI Tutor</a>
+            <a href="exam.html" class="nav-link">Exam Generator</a>
+            <a href="question_answer.html" class="nav-link active">Document Q&A</a>
+        </nav>
+        <div class="sidebar-footer">
+            <p>Academic Assistant</p>
+            <small>Powered by AI</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Document Question Answering</h1>
+                <p>Upload study material and ask questions about it.</p>
+            </div>
+            <a href="../index.html" class="back-link">Dashboard</a>
+        </header>
+
+        <section class="document-panel">
+
+            <div class="upload-panel">
+                <h2>Upload Study Material</h2>
+                <p>Supported formats: PDF and DOCX.</p>
+
+                <input
+                    type="file"
+                    id="documentFile"
+                    accept=".pdf,.docx"
+                >
+
+                <button id="uploadBtn" class="primary-button">
+                    Upload Document
+                </button>
+
+                <p id="uploadStatus" class="status-message">
+                    No document uploaded yet.
+                </p>
+            </div>
+
+            <div class="chat-panel document-chat">
+
+                <div class="chat-heading">
+                    <h2>Ask About Your Document</h2>
+                    <p>Questions will be answered using retrieved document content.</p>
+                </div>
+
+                <div id="documentOutput" class="chat-output">
+                    <div class="assistant-message">
+                        Upload a document first, then ask a question.
+                    </div>
+                </div>
+
+                <div class="chat-input-area">
+                    <textarea
+                        id="documentQuestion"
+                        rows="2"
+                        placeholder="Ask something about your document..."
+                    ></textarea>
+
+                    <button id="documentQuestionBtn" class="primary-button">
+                        Ask Question
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

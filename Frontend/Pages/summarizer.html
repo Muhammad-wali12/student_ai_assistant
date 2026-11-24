@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture Summarizer</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body data-page="summarizer">
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2 class="logo">Student AI</h2>
+        <nav>
+            <a href="../index.html" class="nav-link">Dashboard</a>
+            <a href="summarizer.html" class="nav-link active">Lecture Summarizer</a>
+            <a href="tutor.html" class="nav-link">AI Tutor</a>
+            <a href="exam.html" class="nav-link">Exam Generator</a>
+            <a href="question_answer.html" class="nav-link">Document Q&A</a>
+        </nav>
+        <div class="sidebar-footer">
+            <p>Academic Assistant</p>
+            <small>Powered by AI</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Lecture Summarizer</h1>
+                <p>Turn your lecture notes into concise summaries.</p>
+            </div>
+            <a href="../index.html" class="back-link">Dashboard</a>
+        </header>
+
+        <section class="workspace">
+
+            <div class="input-panel">
+                <h2>Lecture Content</h2>
+                <p>Paste your lecture notes below.</p>
+
+                <textarea
+                    id="lectureText"
+                    placeholder="Paste your lecture content here..."
+                ></textarea>
+
+                <button id="summarizeBtn" class="primary-button">
+                    Generate Summary
+                </button>
+            </div>
+
+            <div class="output-panel">
+                <h2>Generated Summary</h2>
+
+                <div id="summaryOutput" class="output-box">
+                    Your summary will appear here.
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
